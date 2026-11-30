@@ -1,0 +1,9 @@
+200	134131
+302	3244
+304	11763
+403	15
+404	840
+500	6
+501	1
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.

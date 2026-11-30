@@ -1,0 +1,7 @@
+Metric,Value
+Input Records,150000.0
+Valid Records,149999.0
+Invalid Records,1.0
+Unique Hosts,58013.0
+Total Bandwidth (Bytes),2809040389.0
+Total Bandwidth (MB),2678.91
